@@ -1,4 +1,4 @@
-# Test op atleticoamsterdam.nl
+ # Test op atleticoamsterdam.nl
 
 De eerste stap was een lighthouse accesibility test uitvoeren op een zelf gekozen website.
 Ik ben voor de website gegaan van mijn kickboks vereniging. Het is niet de mooiste website dus was erg benieuwd naar het resultaat.
@@ -11,7 +11,7 @@ Uit de test blijkt dat de toegankelijkheid vrij goed is, maar er zijn er paar pu
 2. Niet alle links zijn goed toegankelijk voor bijvoorbeeld een screenreader.
 3. Niet alle headers staan in de goede volgorde. Dit is nodig voor goede keyboard navigatie.
 
-Hoe los je dit op?
+**Hoe los je dit op?**
 
 1. Bij het eerste probleem kan je in CCS de kleur aanpassen van de tekst of de achtergrond. Check daarna weer of het contrast wel goed is,.
 2. **href="taxhike.html" aria-label="Read more about Seminole tax hike">[Read more...**. Hier staat een voorbeeld van een goed toegankelijke link. De screenreader kan niet altijd de tekst van een Img lezen, daarom gebruik je "aria-label" om duidelijk te maken wat de screenreader kan oplezen.
