@@ -1,5 +1,16 @@
 De eerste stap was een lighthouse accesibility test uitvoeren op een zelf gekozen website.
 Ik ben voor de website gegaan van mijn kickboks vereniging. Het is niet de mooiste website dus was erg benieuwd naar het resultaat.
 In Dev Tools ben ik naar lighthouse gegaan en heb ik de test gedaan. Hier zijn de resultaten:
-<img width="300" alt="Screenshot 2023-10-17 at 19 51 01" src="https://github.com/Ryank2004/all-human-wcag-audit/assets/25478764/1161ddc7-4f3a-4fe3-a4b6-d8af691d10c8">
-<img width="300" alt="Screenshot 2023-10-17 at 20 05 40" src="https://github.com/Ryank2004/all-human-wcag-audit/assets/25478764/42d7fe92-69df-4ed1-adf3-403579f656de">
+<img width="800" alt="Screenshot 2023-10-17 at 19 51 01" src="https://github.com/Ryank2004/all-human-wcag-audit/assets/25478764/1161ddc7-4f3a-4fe3-a4b6-d8af691d10c8">
+<img width="800" alt="Screenshot 2023-10-17 at 20 05 40" src="https://github.com/Ryank2004/all-human-wcag-audit/assets/25478764/42d7fe92-69df-4ed1-adf3-403579f656de">
+
+Uit de test blijkt dat de toegankelijkheid vrij goed is, maar er zijn er paar punten die verbeterd kunnen worden.
+1. De tekst van de footer is slecht leesbaar. Het contrast moet hoger.
+2. Niet alle links zijn goed toegankelijk voor bijvoorbeeld een screenreader.
+3. Niet alle headers staan in de goede volgorde. Dit is nodig voor goede keyboard navigatie.
+
+Hoe los je dit op?
+
+1. Bij het eerste probleem kan je in CCS de kleur aanpassen van de tekst of de achtergrond. Check daarna weer of het contrast wel goed is,.
+2. <a href="taxhike.html" aria-label="Read more about Seminole tax hike">[Read more...]</a>. Hier staat een voorbeeld van een goed toegankelijke link. De screenreader kan niet altijd de tekst van een Img lezen, daarom gebruik je "aria-label" om duidelijk te maken wat de screenreader kan oplezen.
+3. Om de volgorde van de headers aan te passen moet je het in de HTML aanpassen. Je mag maar één h1 en hebben niet twee. Dit moet kloppen om een goede tab navigatie te hebben.
